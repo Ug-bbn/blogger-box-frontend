@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(java --version)",
+      "Bash(mvn --version)",
+      "Bash(msiexec //i \"D:\\\\Utilisateurs\\\\hugue\\\\Documents\\\\Dauphine M1\\\\web\\\\node-v24.15.0-x64.msi\" //quiet //norestart)",
+      "Read(//c/Program Files/nodejs//**)",
+      "Bash(\"/c/Program Files/nodejs/node.exe\" --version)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(pip list *)",
+      "Bash(wc *)",
+      "Bash(curl -sS -o backend.zip \"https://start.spring.io/starter.zip?type=maven-project&language=java&bootVersion=3.4.1&baseDir=bbb_tmp&groupId=com.dauphine&artifactId=blogger-box-backend&name=Blogger%20Box%20Backend&description=Blogger%20Box%20Backend&packageName=com.dauphine.blogger&packaging=jar&javaVersion=21&dependencies=web\")",
+      "Bash(unzip -qo backend.zip -d bbb_extract)",
+      "Bash(curl -sS -o backend.zip \"https://start.spring.io/starter.zip?type=maven-project&language=java&bootVersion=3.5.0&baseDir=bbb_tmp&groupId=com.dauphine&artifactId=blogger-box-backend&name=Blogger%20Box%20Backend&description=Blogger%20Box%20Backend&packageName=com.dauphine.blogger&packaging=jar&javaVersion=21&dependencies=web\")",
+      "Bash(rm *)",
+      "Bash(./mvnw.cmd -q compile)",
+      "Bash(mvn -q compile)",
+      "Bash(echo \"---EXIT:$?---\")",
+      "Bash(npm install *)",
+      "Bash(ng version *)",
+      "Bash(export PATH=\"/c/Users/hugue/AppData/Roaming/npm:/c/Program Files/nodejs:$PATH\")",
+      "Bash(ng new *)",
+      "Bash(rm -f blogger-box-frontend/.gitingnore)",
+      "Bash(cp -r blogger-box-frontend-tmp/. blogger-box-frontend/)",
+      "Bash(rm -rf blogger-box-frontend-tmp)",
+      "Bash(rm \"D:/Utilisateurs/hugue/Documents/Dauphine M1/web/blogger-box-frontend/src/app/app.spec.ts\")",
+      "Bash(ng build *)",
+      "Bash(mvn spring-boot:run)",
+      "Bash(ng serve *)",
+      "Bash(curl -sS http://localhost:8080/v1/posts)",
+      "Bash(curl -sS http://localhost:8080/v1/categories)",
+      "Bash(curl -sS -o /dev/null -w \"HTTP %{http_code} in %{time_total}s\\\\n\" http://localhost:4200/)",
+      "Bash(curl -sS http://localhost:4200/)",
+      "Bash(curl *)"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+<div class="post-list">
+  <h2 class="mb-4">Latest Posts</h2>
+
+  <ng-container *ngIf="posts$ | async as posts; else loading">
+    <div *ngIf="posts.length > 0; else empty">
+      <app-post-list-item *ngFor="let post of posts" [post]="post"></app-post-list-item>
+    </div>
+
+    <ng-template #empty>
+      <div class="alert alert-secondary text-center">
+        No posts to display yet. Be the first one to write one!
+      </div>
+    </ng-template>
+  </ng-container>
+
+  <ng-template #loading>
+    <div class="text-center text-muted">
+      <div class="spinner-border" role="status"></div>
+      <div>Loading posts...</div>
+    </div>
+  </ng-template>
+</div>
